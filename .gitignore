@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+# MLflow store and BERT weights are too large for GitHub (screenshot is submitted instead)
+mlflow.db
+mlruns/
+bert_outputs/
+# duplicate of Tweets.csv shipped in the Kaggle archive
+Data/archive (5)/database.sqlite
+# assignment brief (not a deliverable)
+Assignment_2*.pdf
+
+# my old/intermediate files (not part of the submission)
+_archive/
+# pre-trained Google News word2vec (1.7 GB) and its tweet-vocabulary cache
+Data/word2vec-google-news-300.gz
+Data/gnews_tweet_vectors.pkl
+# personal study notes (not part of the submission)
+Project_Study_Notes.pdf
